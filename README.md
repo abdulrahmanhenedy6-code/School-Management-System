@@ -1,8 +1,8 @@
-#School Management System
+# School Management System
 
 A simple console-based School Management System built with Python to practice Object-Oriented Programming (OOP) concepts.
 
-##Features
+## Features
 
 - Add students
 - Add teachers
@@ -14,7 +14,7 @@ A simple console-based School Management System built with Python to practice Ob
 - Search for a person by name
 - Input validation and error handling
 
-##OOP Concepts Used
+## OOP Concepts Used
 
 - Classes and Objects
 - Inheritance
@@ -25,7 +25,7 @@ A simple console-based School Management System built with Python to practice Ob
 - Properties
 - Exception Handling
 
-##Project Structure
+## Project Structure
 
 school-management-system/
 │
@@ -35,7 +35,7 @@ school-management-system/
 ├── classroom.py
 └── README.md
 
-###How to Run
+### How to Run
 
 Make sure Python is installed, then run:
 
